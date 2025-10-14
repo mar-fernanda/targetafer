@@ -1,0 +1,185 @@
+body {
+  background-color: #f1f2ed;
+  display: flex;
+  gap: 10px;
+  margin: 0;
+}
+.principal{
+  display: inline;
+  justify-content:space-between;
+  width: 50%;
+}
+.panel1{
+  position: fixed;  
+  width: 100%;
+  height: 60px; ;
+  background-color: #fff;
+  border-bottom: 2px solid #333;
+  padding: 1px 5px;
+  z-index: 9999;
+  background-color:black;;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.3);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+  color: white;
+  flex: 1;
+  text-align: center;
+
+}
+.cerrar{
+  
+  background-color: #57c0ed;
+  color: white;
+  border-radius: 10%;
+  margin: 10px;
+  margin-left: 100px;
+  ;
+}
+.Perfil{
+  margin: 80px;
+  margin-left: 0px;
+}
+.color {
+  background-color: rgb(115, 60, 166);
+  width: 85%;
+  height: 160px; 
+  margin: 80px;
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+}
+
+.perfil{
+  height: 200px;
+  width: 200px;
+  box-shadow: 4px 4px 5px rgb(157, 149, 149);
+  display: block;
+  object-fit: cover;
+  margin: 40% 30px;
+  overflow: hidden;
+  border-radius: 50%;
+  border: 5px solid white;
+  margin-top: 100px;
+}
+
+h1 {
+  text-align: left;
+  margin-left: 80px;
+  margin-top: 60px;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+p {
+  color: #837d7d;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  margin-left: 80px;
+}
+.descripcion{
+  padding: 1px 5px;
+  text-align: left;
+  margin-left: 5px;
+  display:inline;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2)
+}
+.editar {
+  background-color: #d6f3ff;
+  border: none;
+  color: rgb(81, 77, 79);
+  padding: 8px 16px;
+  text-decoration: none;
+  font-size: 15px;
+  cursor: pointer;
+  margin-left: 20px;
+}
+.educacion{
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2)
+}
+.panel {
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+.tadeo{
+  height: 50px;
+  width: 50px;
+  box-shadow: 4px 4px 5px rgb(157, 149, 149);
+  object-position: center;
+  margin: 0 auto;
+  overflow: hidden;
+  border-radius: 20%;
+  border: 5px solid rgb(87, 73, 250);
+  display: flex;
+}
+.arale{ 
+  height: 50px;
+  width: 50px;
+  box-shadow: 4px 4px 5px rgb(157, 149, 149);
+  object-position: center;
+  margin: 0 auto;
+  overflow: hidden;
+  border-radius: 20%;
+  border: 5px solid rgb(87, 73, 250);
+  display: flex;
+}
+.Arita{
+  height: 50px;
+  width: 50px;
+  box-shadow: 4px 4px 5px rgb(157, 149, 149);
+  object-position: center;
+  margin: 0 auto;
+  overflow: hidden;
+  border-radius: 20%;
+  border: 5px solid rgb(87, 73, 250);
+  display: flex;
+}
+.Tadeito{
+  height: 50px;
+  width: 50px;
+  box-shadow: 4px 4px 5px rgb(157, 149, 149);
+  object-position: center;
+  margin: 0 auto;
+  overflow: hidden;
+  border-radius: 20%;
+  border: 5px solid rgb(87, 73, 250);
+  display: flex;
+}
+.solicitudes{
+  display:inline-block;
+  margin-top: 50%;
+  align-items:first baseline;
+  text-align: right;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  padding: 10px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  margin-bottom: 15px;
+}
+.panel2{
+  margin-right: 10px;
+  display: inline;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+  color: rgb(114, 106, 106);
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2)
+}
+.secundario{
+  display: inline;
+  justify-content: space-between; 
+  gap: 10px; 
+  background-position: unset;
+  width: 50%;
+}
+  button.aceptar { background-color: #57c0ed; color: white;
+  border-radius: 50%; }
+.conexiones{ 
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+  button.rechazar { background-color: #ff4d4d; color: white; 
+  border-radius: 50%;
+}
+.editar{
+  border: transparent;
+  color: #57c0ed;;
+  background-color: transparent;
+}
